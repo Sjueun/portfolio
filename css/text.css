@@ -29,7 +29,7 @@ h2 { font-size: clamp(40px, 8vw, 80px); line-height: 1; }
 h3 { font-size: 24px; }
 h4 { font-family: var(--sub); font-style: italic; font-weight: 700; }
 .tab a, .menu a { font-family: var(--head); font-weight: 700; font-style: italic; }
-.header-content p { max-width: 520px; }
+.header-content p { max-width: 640px; }
 
 footer h3 { margin: 16px 0 6px; }
 ::selection { background: var(--neon-yellow); color: #000; }
