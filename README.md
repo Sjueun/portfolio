@@ -21,7 +21,7 @@
 - AI로 만든 이미지: favicon_star_1.png (HTML Favicon 이미지)
 
 4. 배포주소
-
+- https://sjueun.github.io/portfolio/
 
 [AI 사용 서약]
 본 과제의 코드, 디자인, 글은 생성형 AI(ChatGPT, Claude,
