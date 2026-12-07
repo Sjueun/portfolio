@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>20261287_손주은_portfolio</title>
+    <link rel="shortcut icon" href="./images/favicon_star_1.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&family=Zeyada&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/text.css">
+    <link rel="stylesheet" href="./css/section.css">
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js" defer></script>
+    <script src="./js/index.js" defer></script>
+</head>
+<body>
+    <div class="progress" id="progress"></div>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="#home"><img src="./images/favicon_star_1.png" alt="로고"></a>
+        </div>
+        <button class="hamburger" id="hamburger-btn" aria-label="메뉴 열기">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul id="menu" class="menu">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#skill">SKILLS</a></li>
+            <li><a href="#proj">PROJECT</a></li>
+            <li><a href="#cont">CONTACT</a></li>
+        </ul>
+    </nav>
+    <main>
+    <section class="container">
+        <header id="home" class="header">
+            <div class="header-content">
+                <h1><span class="hl">PORTFOLIO</span></h1>
+                <p>전체적인 디자인 주제는 길거리 가로등에 붙어있는 구직 홍보글인 Tear-off flyer형식의 포스터에서 따와 작업하였습니다. 보통 전화번호가 적혀있어 뜯어가는 아래 뜯어가는 부분은 메뉴를 배치해, 클릭시 각 섹션으로 이동할 수 있습니다!</p>
+            </div>
+        </header>
+        <div class="tear">
+            <div class="tab"><a href="#home">#HOME</a></div>
+            <div class="tab"></div>
+            <div class="tab"><a href="#about">#ABOUT</a></div>
+            <div class="tab"><a href="#skill">#SKILLS</a></div>
+            <div class="tab"><a href="#proj">#PROJECT</a></div>
+            <div class="tab"></div>
+            <div class="tab"><a href="#cont">#CONTACT</a></div>
+            <div class="tab"></div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="title">
+            <h2>ABOUT</h2>
+        </div>
+        <hr>
+        <br>
+        <p class="typed-line">Hi, I&rsquo;m a <span id="typed"></span></p>
+
+        <div class="detail-box">
+            <div class="detail-left">
+                <div class="detail-top">
+                    <div class="detail">
+                        <h3>Name</h3>
+                        <p>Jueun Son (孙主恩)<br>손주은</p>
+                    </div>
+                    <div class="detail">
+                        <h3>Major</h3>
+                        <p>Department of Service and Design Engineering</p>
+                    </div>
+                </div>
+                <div class="detail vision">
+                    <h3>Vision</h3>
+                    <p>사용자 중심의 UX/UI 설계와 이를 현실화하는 개발 역량을 함께 키우며, 아이디어를 완성도 높은 프로덕트로 구현하는 메이커를 꿈꿉니다. <br>"왜"라는 기획적 질문을 놓치지 않으면서도, 서비스의 마찰을 줄이는 직관적인 인터페이스와 탄탄한 코드로 해답을 제시하고자 합니다. <br>기획·디자인·개발의 경계를 넘나드는 유연한 소통 능력과 빠른 실행력을 바탕으로, 팀과 함께 성장하며 실질적인 가치를 만들어내겠습니다!</p>
+                </div>
+            </div>
+            <img src="./images/me_0.png" alt="내 사진">
+        </div>
+    </section>
+
+    <section id="skill" class="section">
+        <div class="title">
+            <h2>SKILLS</h2>
+        </div>
+        <hr>
+        <div class="skill-wrap">
+            <div class="filters" id="filters">
+                <button class="chip active" data-filter="all">ALL</button>
+                <button class="chip" data-filter="lang">LANGUAGE</button>
+                <button class="chip" data-filter="design">DESIGN</button>
+                <button class="chip" data-filter="dev">CODE</button>
+            </div>
+
+            <div class="skill-grid">
+                <article class="skill-card hsk" data-cat="lang">
+                    <h3>HSK <b>4</b></h3>
+                    <p class="sub">중국어 능력시험 4급 · 6급 중 4급</p>
+                    <div class="steps">
+                        <i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i>
+                    </div>
+                    <span class="tag">LANGUAGE</span>
+                </article>
+
+                <article class="skill-card" data-cat="design">
+                    <h3>Photoshop</h3>
+                    <p class="sub">기본 보정과 합성</p>
+                    <div class="bar"><span data-level="35"></span></div>
+                    <em class="pct">35</em>
+                    <span class="tag">DESIGN</span>
+                </article>
+
+                <article class="skill-card" data-cat="design">
+                    <h3>Illustrator</h3>
+                    <p class="sub">로고와 아이콘 같은 벡터 작업</p>
+                    <div class="bar"><span data-level="35"></span></div>
+                    <em class="pct">35</em>
+                    <span class="tag">DESIGN</span>
+                </article>
+
+                <article class="skill-card" data-cat="design">
+                    <h3>Figma</h3>
+                    <p class="sub">UI 시안과 프로토타입 제작</p>
+                    <div class="ring" data-level="65"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42"/><circle class="val" cx="50" cy="50" r="42"/></svg><em>65</em></div>
+                    <span class="tag">DESIGN</span>
+                </article>
+
+                <article class="skill-card" data-cat="dev">
+                    <h3>Python</h3>
+                    <p class="sub">데이터 처리와 간단한 자동화</p>
+                    <div class="ring" data-level="55"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42"/><circle class="val" cx="50" cy="50" r="42"/></svg><em>55</em></div>
+                    <span class="tag">CODE</span>
+                </article>
+
+                <article class="skill-card" data-cat="dev">
+                    <h3>HTML / CSS</h3>
+                    <p class="sub">반응형 레이아웃 마크업</p>
+                    <div class="bar"><span data-level="70"></span></div>
+                    <em class="pct">70</em>
+                    <span class="tag">CODE</span>
+                </article>
+            </div>
+            <p class="note">* 숫자는 스스로 생각하는 숙련도(%)입니다.</p>
+        </div>
+    </section>
+
+    <section id="proj" class="section">
+        <div class="title">
+            <h2>PROJECT</h2>
+        </div>
+        <hr>
+        <div class="proj-wrap">
+            <article class="proj-card" data-title="01) 26 서디공의 밤" data-date="2026.11.13 - 2026.11.14" data-link="./proj/p1_SDE_N_2team.pdf" data-desc="학과 해커톤 &lt;서디공의 밤&gt;에서 '휠체어 사용자의 재난상황 예방, 구조, 지원을 위한 제품 연계 서비스 시스템'을 주제로 서비스 기획, 제품 디자인을 진행하였다.">
+                <a class="thumb" href="./proj/p1_SDE_N_2team.pdf" target="_blank" aria-label="Project 01 열기">
+                    <img src="./proj/p1_img.png" alt="Project 01 썸네일">
+                </a>
+                <div class="info">
+                    <time>2026.11.13 - 2026.11.14</time>
+                    <h3>01) 26 서디공의 밤</h3>
+                    <p>학과 해커톤 <서디공의 밤>에서 '휠체어 사용자의 재난상황 예방, 구조, 지원을 위한 제품 연계 서비스 시스템'을 주제로 서비스 기획, 제품 디자인을 진행하였다.</p>
+                    <a class="go" href="./proj/p1_SDE_N_2team.pdf" target="_blank">VIEW PROJECT</a>
+                </div>
+            </article>
+
+            <article class="proj-card" data-title="02) PI브랜딩 &quot;모아:我&quot;" data-date="2026.05 - 2026.06" data-link="./proj/p2_PIbrand.pdf" data-desc="1학년 디지털 컨텐츠 수업시간에 진행했던 PI브랜드 프로젝트이다. '나'라는 주제로 브랜드를 기획하고 앱 서비스, 그리고 실물 아이템까지 구상하였다.">
+                <a class="thumb" href="./proj/p2_PIbrand.pdf" target="_blank" aria-label="Project 02 열기">
+                    <img src="./proj/p2_img.png" alt="Project 02 썸네일">
+                </a>
+                <div class="info">
+                    <time>2026.05 - 2026.06</time>
+                    <h3>02) PI브랜딩 "모아:我"</h3>
+                    <p>1학년 디지털 컨텐츠 수업시간에 진행했던 PI브랜드 프로젝트이다. '나'라는 주제로 브랜드를 기획하고 앱 서비스, 그리고 실물 아이템까지 구상하였다.</p>
+                    <a class="go" href="./proj/p2_PIbrand.pdf" target="_blank">VIEW PROJECT</a>
+                </div>
+            </article>
+
+            <article class="proj-card" data-title="03) 심리테스트 사이트" data-date="2024.08 - 2024.09" data-link="https://sjueun.github.io/simlisite_update/" data-desc="HTML, CSS, JS를 활용하여 심리테스트 사이트를 제작하였다. 제작과정에서 프론트엔드를 맡아 보이는 화면 전체를 설계하였다.">
+                <a class="thumb" href="https://sjueun.github.io/simlisite_update/" target="_blank" aria-label="Project 03 열기">
+                    <img src="./proj/p3_img.png" alt="Project 03 썸네일">
+                </a>
+                <div class="info">
+                    <time>2024.08 - 2024.09</time>
+                    <h3>03) 심리테스트 사이트</h3>
+                    <p>HTML, CSS, JS를 활용하여 심리테스트 사이트를 제작하였다. 제작과정에서 프론트엔드를 맡아 보이는 화면 전체를 설계하였다.</p>
+                    <a class="go" href="https://sjueun.github.io/simlisite_update/" target="_blank">VIEW PROJECT</a>
+                </div>
+            </article>
+
+            <article class="proj-card" data-title="04) 역사연표" data-date="2025.09 - 2025.12" data-link="https://sjueun.github.io/Historytest2/" data-desc="HTML/CSS를 처음 독학하면서 만든 역사연표 사이트이다.">
+                <a class="thumb" href="https://sjueun.github.io/Historytest2/" target="_blank" aria-label="Project 04 열기">
+                    <video src="./proj/p4_history.mp4" muted loop playsinline preload="metadata"></video>
+                </a>
+                <div class="info">
+                    <time>2023.08 - 2023.09</time>
+                    <h3>04) 역사연표</h3>
+                    <p>HTML/CSS를 처음 독학하면서 만든 역사연표 사이트이다.</p>
+                    <a class="go" href="https://sjueun.github.io/Historytest2/" target="_blank">VIEW PROJECT</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="cont" class="section">
+        <div class="title">
+            <h2>CONTACT</h2>
+        </div>
+        <hr>
+        <div class="cont-wrap">
+            <p class="big">Let's make<br>something<br>together :)</p>
+            <div class="cont-list">
+                <div class="cont-item">
+                    <span class="label">PHONE</span>
+                    <a href="tel:01020184956" class="val">010-2018-4956</a>
+                    <button class="copy" data-copy="010-2018-4956">COPY</button>
+                </div>
+                <div class="cont-item">
+                    <span class="label">GMAIL</span>
+                    <a href="mailto:0000@gmail.com" class="val">0000@gmail.com</a>
+                    <button class="copy" data-copy="0000@gmail.com">COPY</button>
+                </div>
+                <div class="cont-item">
+                    <span class="label">NAVER</span>
+                    <a href="mailto:0000@naver.com" class="val">0000@naver.com</a>
+                    <button class="copy" data-copy="0000@naver.com">COPY</button>
+                </div>
+                <div class="cont-item">
+                    <span class="label">COMPANY</span>
+                    <a href="mailto:20261287@sungshin.ac.kr" class="val">20261287@sungshin.ac.kr</a>
+                    <button class="copy" data-copy="20261287@sungshin.ac.kr">COPY</button>
+                </div>
+                <p class="clock">Seoul <b id="clock">--:--:--</b></p>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <div class="overlay" id="modal">
+        <div class="modal-box">
+            <button class="close" aria-label="닫기">✕</button>
+            <time id="m-date"></time>
+            <h3 id="m-title"></h3>
+            <p id="m-desc"></p>
+            <a class="go" id="m-link" href="#" target="_blank">VIEW PROJECT</a>
+        </div>
+    </div>
+    <div class="toast" id="toast" role="status"></div>
+    <footer>
+        <h3>CONTACT</h3>
+        <div class="footer-row">
+            <div>
+                <h4>Num.</h4>
+                <p>010-2018-4956</p>
+            </div>
+            <div>
+                <h4>E-mail</h4>
+                <p>0000@naver.com<br>0000@gmail.com<br>20261287@sungshin.ac.kr</p>
+            </div>
+        </div>
+        <h3>외부채널</h3>
+        <a href="https://github.com/Sjueun" class="git" target="_blank">github</a>
+        <button class="top" id="to-top">BACK TO TOP</button>
+    </footer>
+</body>
+</html>
