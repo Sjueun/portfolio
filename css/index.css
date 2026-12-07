@@ -142,8 +142,7 @@
     bottom: 0;
     width: 0;
     height: 0;
-    /* 위쪽 절반 = 접힌 종이 뒷면, 아래쪽 절반 = 떨어져 나간 자리(.tear 배경색) */
-    background: linear-gradient(135deg, #f7f7f8, #cfcfd2 50%, rgba(85, 85, 85, 1) 50%);
+    background: linear-gradient(135deg, #f7f7f8, #cfcfd2 50%, rgba(107, 107, 108, 1) 50%);
     transition: width 0.3s ease-out, height 0.3s ease-out;
 }
 .tab:has(a):hover::after {
@@ -167,6 +166,10 @@ footer {
 @media (max-width: 768px) {
     .tab {
         font-size: 0;
+    }
+    .tab:has(a):hover::after {
+        width: 0;
+        height: 0;
     }
     .tab:nth-child(2),
     .tab:nth-child(3),
