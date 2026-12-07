@@ -96,7 +96,7 @@ hr {
 }
 #typed { background-image: linear-gradient(transparent 55%, var(--neon-green) 55%); }
 
-/* ===== shared ===== */
+/* ===== 공통 ===== */
 .title h2 { display: inline-block; background: var(--neon-yellow); padding: 0 14px; transform: rotate(-1.5deg); }
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .6s, transform .6s; }
 .reveal.show { opacity: 1; transform: none; }
@@ -136,7 +136,7 @@ hr {
 .ring em { position: absolute; inset: 0; display: flex; justify-content: center; align-items: center; }
 .note { margin-top: 24px; font-size: 13px; color: #666; }
 
-/* ===== PROJECT ===== */
+/* ===== PROJ ===== */
 .proj-wrap { display: flex; flex-wrap: wrap; gap: 30px; }
 .proj-card { cursor: pointer; flex: 1 1 calc(50% - 15px); min-width: 0; background: #fff; border: 2px solid var(--ink); transition: background .3s, opacity .6s, transform .6s; }
 .proj-card:hover { background: var(--neon-yellow); }
@@ -181,7 +181,7 @@ hr {
 
 .proj-card:hover .go { background: var(--neon-green); color: #000; }
 
-/* ===== MODAL ===== */
+/* ===== 모달 ===== */
 .overlay {
     position: fixed; inset: 0; z-index: 2500; padding: 20px;
     display: flex; justify-content: center; align-items: center;
