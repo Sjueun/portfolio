@@ -9,16 +9,6 @@ document.addEventListener('click', (e) => {
     if (!e.target.closest('.hamburger')) menu.classList.remove('active');
 });
 
-/* 상단 스크롤 진행바 */
-const progress = document.getElementById('progress');
-function updateProgress() {
-    const max = document.documentElement.scrollHeight - innerHeight;
-    let percent = 0;
-    if (max > 0) percent = scrollY / max * 100;
-    progress.style.width = percent + '%';
-}
-addEventListener('scroll', updateProgress);
-
 /* 네비: ABOUT 영역에 들어서면 햄버거 대신 가로 메뉴 */
 const navbar = document.querySelector('.navbar');
 const aboutSec = document.getElementById('about');
