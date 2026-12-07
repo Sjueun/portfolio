@@ -186,7 +186,6 @@ html::-webkit-scrollbar {
     display: none;
 }
 html { scroll-behavior: smooth; }
-.progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; z-index: 2000; background: var(--neon-green); }
 .menu a:hover { background: linear-gradient(transparent 60%, var(--neon-yellow) 60%); }
 footer { padding: 24px 20px; position: relative; }
 footer p { color: #bbb; }
