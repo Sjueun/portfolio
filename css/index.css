@@ -194,7 +194,6 @@ footer h3 { color: var(--neon-green); }
     border: 2px solid var(--neon-yellow); transition: transform .2s, background .2s;
 }
 .top:hover { transform: translateY(-4px); background: var(--neon-green); border-color: var(--neon-green); }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
 
 .footer-row { display: flex; flex-wrap: wrap; gap: 24px 80px; }
 .footer-row h4 { color: var(--neon-yellow); }
