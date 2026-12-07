@@ -22,6 +22,7 @@
 
 4. 배포주소
 - https://sjueun.github.io/portfolio/
+- https://sonje.dothome.co.kr/
 
 [AI 사용 서약]
 본 과제의 코드, 디자인, 글은 생성형 AI(ChatGPT, Claude,
