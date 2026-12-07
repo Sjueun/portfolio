@@ -91,7 +91,7 @@ hr {
     }
 }
 .typed-line {
-    margin: 0 clamp(40px, 8vw, 100px) 60px;
+    margin: 0 clamp(40px, 8vw, 100px) 50px;
     font: 700 italic clamp(28px, 5vw, 44px)/1.2 var(--head);
 }
 #typed { background-image: linear-gradient(transparent 55%, var(--neon-green) 55%); }
